@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuro-Psych Reviewer Dashboard</title>
+    <link rel="stylesheet" href="../asset/index.css">
+</head>
+<body>
+
+   <div class="quiz-container">
+    <div id="interview-box">
+        <div class="quiz-header">
+            <h2>Mock Interview Session</h2>
+            <p>I-type ang iyong sagot para ma-review pagkatapos.</p>
+        </div>
+
+        <div class="question-display">
+            <h3 id="interview-question">Loading...</h3>
+        </div>
+
+        <textarea id="answer-input" placeholder="I-type dito ang iyong sagot..."></textarea>
+
+        <div class="quiz-footer">
+            <button id="next-q-btn">Save & Next Question</button>
+            <button id="finish-btn" class="hidden">Finish & View Answers</button>
+        </div>
+    </div>
+
+    <div id="review-box" class="hidden">
+        <h2>Your Interview Summary</h2>
+        <div id="answers-summary"></div>
+        <button onclick="location.reload()">Try Again</button>
+        <a href="../index.html" class="back-link">Back to Menu</a>
+    </div>
+</div>
+
+
+ <script src="../asset/interview.js"></script>
+
+</body>
+</html>
